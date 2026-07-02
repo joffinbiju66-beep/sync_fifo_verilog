@@ -1,6 +1,6 @@
 *.vcd
 fifo_tb
+syncfifo
 a.out
 *.out
 *.log
-
