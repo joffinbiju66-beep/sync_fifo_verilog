@@ -1,0 +1,6 @@
+*.vcd
+fifo_tb
+a.out
+*.out
+*.log
+
